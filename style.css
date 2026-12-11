@@ -659,11 +659,11 @@ body {
   text-transform: uppercase;
 }
 
-/* Step 5: Contact Links with Official App Brand Icons (Larger & Clearer) */
+/* Step 5: Contact Links (3 Channels: Instagram, Line OA, TikTok) */
 .contact-block {
   margin-top: 34px;
   width: 100%;
-  max-width: 920px;
+  max-width: 760px;
   opacity: 0;
   transform: translate3d(0, 26px, 0);
   will-change: transform, opacity;
@@ -681,15 +681,15 @@ body {
 
 .social-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
 }
 
 .social-card {
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 13px 16px;
+  padding: 14px 18px;
   border-radius: 18px;
   background: rgba(14, 34, 78, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.24);
@@ -709,7 +709,6 @@ body {
 
 .social-ig:hover { border-color: rgba(225, 48, 108, 0.9); }
 .social-line:hover { border-color: rgba(6, 199, 85, 0.9); }
-.social-fb:hover { border-color: rgba(24, 119, 242, 0.95); }
 .social-tt:hover { border-color: rgba(37, 244, 238, 0.9); }
 
 .social-icon {
@@ -736,14 +735,14 @@ body {
 }
 
 .social-name {
-  font-size: 14px;
+  font-size: 14.5px;
   font-weight: 700;
   color: #ffffff;
   line-height: 1.2;
 }
 
 .social-handle {
-  font-size: 11.5px;
+  font-size: 12px;
   color: #cbd5e1;
   margin-top: 3px;
   white-space: nowrap;
@@ -760,10 +759,6 @@ body {
   background: #06c755;
 }
 
-.icon-fb {
-  background: #1877f2;
-}
-
 .icon-tt {
   background: #09090b;
   border: 1px solid rgba(255, 255, 255, 0.22);
@@ -772,7 +767,7 @@ body {
 .social-arrow {
   margin-left: auto;
   color: #e2e8f0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 /* Scroll Indicator (Step 1) */
@@ -852,7 +847,30 @@ body {
   display: none;
 }
 
-/* Mobile Responsive Adjustments */
+/* Mobile & Portrait iPad Contact Stack (Single Column Vertical List) */
+@media (max-width: 768px), (max-width: 1024px) and (orientation: portrait) {
+  .contact-block {
+    margin-top: 24px;
+    max-width: 420px;
+  }
+
+  .mobile-contact-heading {
+    display: block;
+  }
+
+  .social-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .social-card {
+    border-radius: 16px;
+    padding: 11px 16px;
+    gap: 14px;
+  }
+}
+
+/* Phone-Specific Compact Typography & Chrome */
 @media (max-width: 768px) {
   .desktop-only {
     display: none;
@@ -911,23 +929,7 @@ body {
   }
 
   .contact-block {
-    margin-top: 20px;
     max-width: 370px;
-  }
-
-  .mobile-contact-heading {
-    display: block;
-  }
-
-  .social-grid {
-    grid-template-columns: 1fr;
-    gap: 9px;
-  }
-
-  .social-card {
-    border-radius: 15px;
-    padding: 10px 14px;
-    gap: 13px;
   }
 
   .social-icon {
